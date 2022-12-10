@@ -1,1 +1,1 @@
-[Home](home.md)   [quickstart](quickstart.md)
+\[[Home](home)\]   \[[quickstart](quickstart)\]
